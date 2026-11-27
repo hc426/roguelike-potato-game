@@ -29,10 +29,6 @@ cheapest to build.
 2. Open this folder (`project.godot`) in Godot.
 3. Press **F5**.
 
-A portable copy used to validate this project lives at
-`C:\Users\Hecheng\AppData\Local\Temp\opencode\godot\Godot_v4.7.2-stable_win64.exe`
-(temp dir — grab a permanent copy from godotengine.org).
-
 ### CLI checks (no editor needed)
 
 ```powershell
