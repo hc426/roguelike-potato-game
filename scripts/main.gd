@@ -466,12 +466,29 @@ func _animate_die_roll(i: int) -> void:
 	tween.tween_property(die, "rotation", settle, 0.30).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
 
 
-func _animate_dice_changes(before: Array) -> void:
+func _animate_all_dice() -> void:
+	for i in range(dice_nodes.size()):
+		_animate_die_roll(i)
+
+
+func _animate_unlocked_dice() -> void:
 	if combat == null:
 		return
 	for i in range(dice_nodes.size()):
-		if i < combat.faces.size() and int(before[i]) != int(combat.faces[i]):
+		if i < combat.locked.size() and not bool(combat.locked[i]):
 			_animate_die_roll(i)
+
+
+func _animate_dice_changes(before: Array) -> void:
+	# For effects that MAY reroll dice (e.g. a rapid art). If anything changed,
+	# animate every unlocked die - including ones that landed on the same face,
+	# since they were physically rerolled.
+	if combat == null:
+		return
+	for i in range(before.size()):
+		if int(before[i]) != int(combat.faces[i]):
+			_animate_unlocked_dice()
+			return
 
 
 func _set_die_tint(i: int) -> void:
@@ -803,7 +820,7 @@ func _on_reroll_pressed() -> void:
 		combat.note("Rerolled %d unlocked dice." % changed)
 	else:
 		combat.note("Every die was locked - nothing to reroll.")
-	_animate_dice_changes(before)
+	_animate_unlocked_dice()
 	_refresh()
 
 
@@ -814,9 +831,11 @@ func _on_end_turn_pressed() -> void:
 func _end_turn() -> void:
 	if combat == null or combat.battle_over:
 		return
-	var before: Array = combat.faces.duplicate()
 	combat.end_player_turn()
-	_animate_dice_changes(before)
+	if not bool(combat.battle_over):
+		# A new turn re-rolls all five dice, so animate all five - not just the
+		# ones whose face value happened to change.
+		_animate_all_dice()
 	_refresh()
 
 
