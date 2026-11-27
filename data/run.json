@@ -1,0 +1,30 @@
+{
+  "player": {
+    "name": "Caesar",
+    "max_hp": 50,
+    "heal_between": 10
+  },
+  "starting_deck": [
+    "slash",
+    "slash",
+    "slash",
+    "shield_brace",
+    "shield_brace",
+    "dissect",
+    "dissect",
+    "field_dressing"
+  ],
+  "fights": [
+    "pompeian_skirmisher",
+    "capitoline_sentry",
+    "cassius"
+  ],
+  "rapid_deck": [
+    "quickstab",
+    "quickstab",
+    "parry",
+    "second_wind",
+    "rally",
+    "divine_hand"
+  ]
+}

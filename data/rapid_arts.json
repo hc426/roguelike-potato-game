@@ -1,0 +1,44 @@
+{
+  "rapid_arts": [
+    {
+      "id": "quickstab",
+      "name": "Quick Stab",
+      "cost": 1,
+      "effects": [
+        { "effect": "damage", "amount": 7 },
+        { "effect": "draw", "amount": 1 }
+      ],
+      "text": "Deal 7 damage. Draw a technique card."
+    },
+    {
+      "id": "parry",
+      "name": "Parry",
+      "cost": 1,
+      "effects": [ { "effect": "block", "amount": 6 } ],
+      "text": "Gain 6 Block."
+    },
+    {
+      "id": "second_wind",
+      "name": "Second Wind",
+      "cost": 1,
+      "exhaust": true,
+      "effects": [ { "effect": "heal", "amount": 6 } ],
+      "text": "Heal 6 HP."
+    },
+    {
+      "id": "rally",
+      "name": "Rally",
+      "cost": 2,
+      "exhaust": true,
+      "effects": [ { "effect": "strength", "amount": 1 } ],
+      "text": "Gain 1 Strength for the rest of the battle."
+    },
+    {
+      "id": "divine_hand",
+      "name": "Divine Hand",
+      "cost": 1,
+      "effects": [ { "effect": "free_reroll" } ],
+      "text": "Reroll all unlocked dice, without using a reroll."
+    }
+  ]
+}

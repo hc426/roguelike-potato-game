@@ -1,0 +1,95 @@
+{
+  "techniques": [
+    {
+      "id": "slash",
+      "name": "Gladius Slash",
+      "req": { "kind": "pair" },
+      "effects": [ { "effect": "damage", "amount": 5 } ],
+      "text": "Deal 5 damage."
+    },
+    {
+      "id": "ember_jab",
+      "name": "Ember Jab",
+      "req": { "kind": "pair" },
+      "effects": [ { "effect": "damage", "amount": 4 }, { "effect": "burn", "amount": 3 } ],
+      "text": "Deal 4 damage. Apply 3 Burn."
+    },
+    {
+      "id": "aqua_volley",
+      "name": "Aqua Volley",
+      "req": { "kind": "pair" },
+      "effects": [ { "effect": "damage", "amount": 4 }, { "effect": "damage_up_self", "amount": 2 } ],
+      "text": "Deal 4 damage. This attack deals +2 damage for the rest of the battle."
+    },
+    {
+      "id": "shield_brace",
+      "name": "Shield Brace",
+      "req": { "kind": "pair" },
+      "effects": [ { "effect": "block", "amount": 4 } ],
+      "text": "Gain 4 Block."
+    },
+    {
+      "id": "field_dressing",
+      "name": "Field Dressing",
+      "req": { "kind": "pair" },
+      "effects": [ { "effect": "heal", "amount": 5 } ],
+      "text": "Heal 5 HP."
+    },
+    {
+      "id": "dissect",
+      "name": "Dissect",
+      "req": { "kind": "pair" },
+      "effects": [ { "effect": "damage", "amount": 2, "times": 2 }, { "effect": "draw", "amount": 1 } ],
+      "text": "Deal 2 damage twice. Draw a card."
+    },
+    {
+      "id": "twin_pugio",
+      "name": "Twin Pugio",
+      "req": { "kind": "two_pair" },
+      "effects": [ { "effect": "damage", "amount": 3, "times": 2 } ],
+      "text": "Deal 3 damage twice."
+    },
+    {
+      "id": "flame_column",
+      "name": "Flame Column",
+      "req": { "kind": "triple" },
+      "effects": [ { "effect": "damage", "amount": 14 }, { "effect": "burn", "amount": 4 } ],
+      "text": "Deal 14 damage. Apply 4 Burn."
+    },
+    {
+      "id": "pila_hail",
+      "name": "Pila Hail",
+      "req": { "kind": "short_straight" },
+      "effects": [ { "effect": "damage", "amount": 12 }, { "effect": "stun", "chance": 0.75 } ],
+      "text": "Deal 12 damage. 75% chance to Stun."
+    },
+    {
+      "id": "testudo",
+      "name": "Testudo Formation",
+      "req": { "kind": "full_house" },
+      "effects": [ { "effect": "block", "amount": 10 }, { "effect": "damage", "amount": 10 } ],
+      "text": "Gain 10 Block. Deal 10 damage."
+    },
+    {
+      "id": "crown_thrust",
+      "name": "Crown Thrust",
+      "req": { "kind": "quad" },
+      "effects": [ { "effect": "damage", "amount": 22, "pierce": true } ],
+      "text": "Deal 22 damage. Ignores Block."
+    },
+    {
+      "id": "legion_advance",
+      "name": "Legion Advance",
+      "req": { "kind": "long_straight" },
+      "effects": [ { "effect": "damage", "amount": 28 } ],
+      "text": "Deal 28 damage."
+    },
+    {
+      "id": "veni_vidi",
+      "name": "Veni, Vidi, Vici",
+      "req": { "kind": "quint" },
+      "effects": [ { "effect": "damage", "amount": 40 } ],
+      "text": "Deal 40 damage."
+    }
+  ]
+}

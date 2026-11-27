@@ -1,0 +1,39 @@
+{
+  "enemies": [
+    {
+      "id": "pompeian_skirmisher",
+      "name": "Pompeian Skirmisher",
+      "max_hp": 32,
+      "intro": "A Pompeian skirmisher recognizes your banner and draws steel.",
+      "moves": [
+        { "name": "Gladius Slash", "damage": 7, "weight": 3 },
+        { "name": "Body Blow", "damage": 4, "weight": 2 },
+        { "name": "Shield Wall", "block": 6, "weight": 1 }
+      ]
+    },
+    {
+      "id": "capitoline_sentry",
+      "name": "Capitoline Sentry",
+      "max_hp": 46,
+      "intro": "A sentry of the Capitoline bars your way. For Rome? Or for the conspirators?",
+      "moves": [
+        { "name": "Pilum Thrust", "damage": 9, "weight": 3 },
+        { "name": "Cleave", "damage": 5, "times": 2, "weight": 2 },
+        { "name": "Brace", "block": 8, "weight": 1 },
+        { "name": "Rally", "strength": 2, "weight": 1 }
+      ]
+    },
+    {
+      "id": "cassius",
+      "name": "Cassius, the Lean",
+      "max_hp": 70,
+      "intro": "\u201cHe thinks too much. Such men are dangerous.\u201d Cassius smiles thinly.",
+      "moves": [
+        { "name": "Dagger Flurry", "damage": 3, "times": 3, "weight": 3 },
+        { "name": "Poisoned Blade", "damage": 8, "weight": 2 },
+        { "name": "Cunning Plot", "strength": 2, "weight": 1 },
+        { "name": "Second Guess", "block": 10, "weight": 1 }
+      ]
+    }
+  ]
+}
