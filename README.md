@@ -1,1 +1,1 @@
-# roguelike-potato-game
+# potato-game
